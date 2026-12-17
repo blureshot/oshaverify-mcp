@@ -1,0 +1,33 @@
+{
+  "name": "oshaverify-mcp",
+  "version": "1.0.0",
+  "description": "OSHAVerify: OSHA inspections, citations and penalties by employer, with vendor screening,. MCP stdio bridge.",
+  "mcpName": "com.oshaverify/osha-violations-lookup",
+  "bin": {
+    "oshaverify-mcp": "bin/oshaverify-mcp.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.19.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "osha",
+    "safety",
+    "citations",
+    "contractor-prequalification",
+    "vendor-screening",
+    "compliance",
+    "oshaverify"
+  ],
+  "homepage": "https://oshaverify.com/osha-data-api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blureshot/oshaverify-mcp.git"
+  },
+  "license": "MIT"
+}

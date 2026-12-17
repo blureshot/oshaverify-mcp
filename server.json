@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.oshaverify/osha-violations-lookup",
+  "title": "OSHAVerify OSHA Violations Lookup",
+  "description": "OSHA inspections, citations and penalties by employer from US DOL data, with vendor screening.",
+  "version": "1.0.0",
+  "websiteUrl": "https://oshaverify.com/osha-data-api/",
+  "icons": [
+    {
+      "src": "https://oshaverify.com/static/img/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://oshaverify.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer <OSHAVerify API key>. Without it the free tools work with a daily limit.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/oshaverify-mcp",
+    "source": "github"
+  }
+}
