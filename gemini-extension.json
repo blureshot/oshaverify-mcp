@@ -1,0 +1,10 @@
+{
+  "name": "oshaverify",
+  "description": "OSHAVerify: OSHA inspections, citations and penalties by employer, with vendor screening.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "oshaverify": {
+      "httpUrl": "https://oshaverify.com/mcp"
+    }
+  }
+}

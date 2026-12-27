@@ -108,6 +108,14 @@ OpenCode (`opencode.json`):
 
 Claude (claude.ai, Desktop): Settings, Connectors, Add custom connector, URL `https://oshaverify.com/mcp`.
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/blureshot/oshaverify-mcp
+```
+
+The extension manifest `gemini-extension.json` connects Gemini CLI to the remote endpoint.
+
 ### Local stdio (for clients without remote MCP support)
 
 This repository contains a small stdio bridge to the hosted server, built on [mcp-remote](https://github.com/geelen/mcp-remote):
