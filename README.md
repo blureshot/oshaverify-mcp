@@ -1,5 +1,7 @@
 # OSHAVerify MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blureshot-oshaverify-mcp-bb49df85/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blureshot-oshaverify-mcp-bb49df85)
+
 [OSHAVerify](https://oshaverify.com/?utm_source=github&utm_medium=readme&utm_campaign=oshaverify-mcp) returns the five-year OSHA record of an employer from public US Department of Labor data: inspections, citation items, standards and penalties. It also lists establishments cited in the last 90 days and screens vendor lists.
 
 - **Remote endpoint (Streamable HTTP):** `https://oshaverify.com/mcp`
